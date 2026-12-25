@@ -297,3 +297,7 @@ Contributions are welcome! Please:
 ## License
 
 MIT
+
+## Also from Just Every
+
+Free, open source tools you run in your own Cloudflare account: a [help desk](https://justevery.com/happytohelp/?utm_source=github&utm_campaign=mcp-screenshot-website-fast), a [status page](https://justevery.com/lamp/?utm_source=github&utm_campaign=mcp-screenshot-website-fast), [uptime checks](https://justevery.com/uptime/?utm_source=github&utm_campaign=mcp-screenshot-website-fast) and [47 in all](https://justevery.com/open-source/?utm_source=github&utm_campaign=mcp-screenshot-website-fast). One command starts one on your computer.
